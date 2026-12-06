@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PULSE｜名古屋・栄のパーソナルジム（ポートフォリオ用サンプルLP）</title>
+<meta name="description" content="完全個室・マンツーマンのパーソナルジムPULSE。無料カウンセリング受付中。※本ページはポートフォリオ用のサンプルです。">
+<meta property="og:title" content="PULSE｜名古屋・栄のパーソナルジム（ポートフォリオ用サンプルLP）">
+<meta property="og:description" content="完全個室・マンツーマンのパーソナルジムPULSE。無料カウンセリング受付中。※本ページはポートフォリオ用のサンプルです。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://portfolio-lp-rayout19920527-cmyks-projects.vercel.app/assets/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d11">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d11'/%3E%3Cpath d='M23 50V14h12a11 11 0 0 1 0 22H23' fill='none' stroke='%23c8f542' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero.jpg">
+<style>
+:root{
+--bg:#0b0d11;
+--bg2:#10131a;
+--card:#161a23;
+--line:rgba(255,255,255,.09);
+--txt:#f4f5f7;
+--sub:#a9afbc;
+--acc:#c8f542;
+--acc2:#8be04e;
+--acc-ink:#131803;
+--radius:20px;
+--max:1160px;
+--shadow:0 30px 60px rgba(0,0,0,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+background:var(--bg);color:var(--txt);line-height:1.8;letter-spacing:.02em;
+-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+::selection{background:var(--acc);color:var(--acc-ink)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.sec{padding:120px 0}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.eyebrow{
+display:inline-flex;align-items:center;gap:13px;font-size:11px;letter-spacing:.38em;
+color:var(--acc);font-weight:700;text-transform:uppercase;margin-bottom:20px;
+}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--acc);transform:rotate(45deg);flex:none}
+.sec-head.center .eyebrow::after{content:"";width:8px;height:8px;background:var(--acc);transform:rotate(45deg);flex:none}
+h2{font-size:clamp(29px,4.2vw,44px);line-height:1.38;font-weight:800;letter-spacing:.04em;text-wrap:balance}
+h2 .hl{color:var(--acc)}
+.lead{color:var(--sub);margin-top:18px;font-size:16.5px;line-height:1.95}
+.btn{
+display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);
+font-weight:800;font-size:16px;padding:17px 36px;border-radius:999px;border:none;cursor:pointer;
+transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 12px 32px rgba(200,245,66,.25);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(200,245,66,.32)}
+.btn.ghost{background:rgba(10,12,16,.35);color:var(--txt);border:1px solid rgba(255,255,255,.35);box-shadow:none;backdrop-filter:blur(6px)}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.btn .arr{font-weight:900}
+.note{font-size:12px;color:var(--sub)}
+
+/* ===== Header ===== */
+header{
+position:fixed;inset:0 0 auto 0;z-index:50;
+transition:background .3s ease,border-color .3s ease; border-bottom:1px solid transparent;
+}
+header.scrolled{background:rgba(11,13,17,.88);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.14em;font-size:19px;line-height:1.25}
+.logo svg{flex:none}
+.logo small{font-size:10px;letter-spacing:.24em;color:var(--sub);font-weight:600}
+.nav-links{display:flex;gap:34px;font-size:14px;font-weight:600}
+.nav-links a{color:#cfd4dd;transition:color .2s}
+.nav-links a:hover{color:var(--acc)}
+.nav-cta{display:inline-flex;background:var(--acc);color:var(--acc-ink);font-weight:800;font-size:14px;padding:11px 24px;border-radius:999px}
+.burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{display:block;width:24px;height:2px;background:var(--txt);margin:6px 0;transition:.3s}
+@media(max-width:820px){
+.nav-links,.nav .nav-cta{display:none}
+.burger{display:block}
+.nav-links.open{
+display:flex;flex-direction:column;gap:0;position:absolute;top:76px;left:0;right:0;
+background:rgba(11,13,17,.97);border-bottom:1px solid var(--line);padding:8px 28px 20px;
+}
+.nav-links.open a{padding:13px 0;border-bottom:1px solid var(--line);color:var(--txt)}
+}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:100svh}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;animation:heroZoom 20s ease-in-out infinite alternate;will-change:transform}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-shade{position:absolute;inset:0;background:
+linear-gradient(90deg,rgba(8,10,14,.9) 0%,rgba(8,10,14,.78) 44%,rgba(8,10,14,.42) 74%,rgba(8,10,14,.5) 100%),
+linear-gradient(180deg,rgba(8,10,14,.42) 0%,rgba(8,10,14,0) 26%,rgba(8,10,14,0) 55%,rgba(11,13,17,.92) 96%)
+}
+.hero-inner{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;padding:158px 0 56px;width:100%}
+.hero-copy{max-width:640px}
+.hero-badge{
+display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(200,245,66,.45);color:var(--acc);
+font-size:13px;font-weight:700;letter-spacing:.08em;padding:7px 16px;border-radius:999px;margin-bottom:26px;background:rgba(10,12,16,.45);backdrop-filter:blur(6px);
+}
+.hero h1{font-size:clamp(42px,6.4vw,70px);line-height:1.24;font-weight:900;letter-spacing:.02em;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.hero h1 .hl{
+background:linear-gradient(92deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.sub{color:#dde1e8;font-size:17px;margin:28px 0 38px;max-width:540px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-points{display:flex;gap:30px;margin-top:46px;flex-wrap:wrap}
+.hero-points div{border-left:2px solid var(--acc);padding-left:13px}
+.hero-points b{display:block;font-size:20px;line-height:1.3}
+.hero-points span{font-size:12px;color:#c3c9d4}
+video.hero-bg{animation:none}
+.hero-stats{
+position:relative;z-index:1;border-top:1px solid rgba(255,255,255,.14);
+background:rgba(9,11,15,.55);backdrop-filter:blur(14px);
+}
+.hero-stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.hero-stats div{padding:22px 26px;border-left:1px solid rgba(255,255,255,.1)}
+.hero-stats div:first-child{border-left:none;padding-left:0}
+.hero-stats b{font-size:25px;color:var(--acc);letter-spacing:.02em}
+.hero-stats span{display:block;font-size:12px;color:#c3c9d4;margin-top:2px}
+@media(max-width:900px){
+.hero-stats .wrap{grid-template-columns:1fr 1fr}
+.hero-stats div{padding:18px 20px}
+.hero-stats div:nth-child(3){border-left:none;padding-left:0}
+.hero-inner{padding-top:130px}
+}
+
+/* ===== Pain ===== */
+.pain{background:var(--bg2)}
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pain-item{
+display:flex;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+transition:border-color .25s ease,transform .25s ease;
+}
+.pain-item:hover{border-color:rgba(200,245,66,.35);transform:translateY(-3px)}
+.pain-item .ic{
+flex:none;width:46px;height:46px;border-radius:13px;background:rgba(200,245,66,.1);
+display:flex;align-items:center;justify-content:center;
+}
+.pain-item h3{font-size:17px;margin-bottom:6px}
+.pain-item p{color:var(--sub);font-size:14px}
+.pain-answer{margin-top:38px;text-align:center;font-size:clamp(19px,3vw,25px);font-weight:800}
+.pain-answer .hl{color:var(--acc)}
+@media(max-width:760px){.pain-grid{grid-template-columns:1fr}}
+
+/* ===== Features ===== */
+.feat-layout{display:grid;grid-template-columns:1.02fr .98fr;gap:64px;align-items:start}
+.feat-photo{position:sticky;top:104px}
+.feat-photo .ph{
+border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.feat-photo img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:60% 42%}
+.feat-photo figcaption{margin-top:14px;font-size:12px;color:var(--sub)}
+.feat-photo .chip{
+display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--card);border:1px solid var(--line);
+border-radius:14px;padding:12px 18px;font-size:13.5px;color:#dfe3ea;
+}
+.feat-photo .chip b{color:var(--acc)}
+.feat-list{display:flex;flex-direction:column}
+.feat{padding:34px 0;border-bottom:1px solid var(--line)}
+.feat:first-child{padding-top:6px}
+.feat:last-child{border-bottom:none;padding-bottom:0}
+.feat .num{
+font-size:36px;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(200,245,66,.6);
+margin-bottom:14px;display:flex;align-items:center;gap:16px;
+}
+.feat .num::after{content:"";flex:0 0 56px;height:1px;background:linear-gradient(90deg,rgba(200,245,66,.55),rgba(200,245,66,0))}
+.feat h3{font-size:22px;margin-bottom:10px;letter-spacing:.02em}
+.feat p{color:var(--sub);font-size:15px}
+.feat ul{list-style:none;margin-top:16px}
+.feat li{font-size:14.5px;padding:5px 0 5px 26px;position:relative;color:#dde1e8}
+.feat li::before{content:"";position:absolute;left:1px;top:14px;width:12px;height:7px;border-left:2.5px solid var(--acc);border-bottom:2.5px solid var(--acc);transform:rotate(-45deg)}
+@media(max-width:960px){
+.feat-layout{grid-template-columns:1fr;gap:44px}
+.feat-photo{position:static}
+}
+
+/* ===== Trainers ===== */
+.trainers{background:var(--bg2)}
+.tr-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tr-card{
+background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;
+transition:transform .25s ease,border-color .25s ease;display:flex;flex-direction:column;
+}
+.tr-card:hover{transform:translateY(-5px);border-color:rgba(200,245,66,.4)}
+.tr-photo{overflow:hidden}
+.tr-photo img{
+width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease;
+}
+.tr-card:hover .tr-photo img{transform:scale(1.04)}
+.tr-photo.m img{object-position:50% 18%}
+.tr-photo.f img{object-position:50% 16%}
+.tr-body{padding:30px 32px 34px}
+.tr-body h3{font-size:21px}
+.tr-body .role{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em;margin:2px 0 12px}
+.tr-body p{color:var(--sub);font-size:14.5px}
+.tr-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tr-tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:5px 13px;color:#dde1e8;background:rgba(255,255,255,.03)}
+@media(max-width:820px){.tr-grid{grid-template-columns:1fr}}
+
+/* ===== Voices ===== */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.voice{
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;position:relative;overflow:hidden;
+}
+.voice::before{
+content:"“";position:absolute;top:2px;right:18px;font-size:110px;line-height:1;
+color:rgba(200,245,66,.13);font-weight:900;font-family:Georgia,serif;
+}
+.voice .stars{color:var(--acc);letter-spacing:3px;font-size:15px;margin-bottom:14px}
+.voice p{font-size:14.5px;color:#e6e9ef;position:relative}
+.voice .who{margin-top:18px;font-size:13px;color:var(--sub)}
+.voice .who b{color:var(--txt)}
+@media(max-width:900px){.voice-grid{grid-template-columns:1fr}}
+
+/* ===== Price ===== */
+.price{background:var(--bg2)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:38px 30px;
+display:flex;flex-direction:column;position:relative;
+}
+.plan.pop{
+border-color:rgba(200,245,66,.75);background:linear-gradient(180deg,rgba(200,245,66,.08),var(--card) 55%);
+box-shadow:0 24px 50px rgba(0,0,0,.4),0 0 0 1px rgba(200,245,66,.15);
+}
+@media(min-width:901px){.plan.pop{transform:translateY(-10px)}}
+.plan .tag{
+position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--acc);color:var(--acc-ink);
+font-size:12px;font-weight:800;padding:5px 18px;border-radius:999px;white-space:nowrap;letter-spacing:.06em;
+}
+.plan h3{font-size:18px;text-align:center}
+.plan .desc{text-align:center;color:var(--sub);font-size:13px;margin:8px 0 22px}
+.plan .amount{text-align:center;font-size:15px;color:var(--sub)}
+.plan .amount b{font-size:40px;color:var(--txt);letter-spacing:.01em}
+.plan .amount b.pop-num{color:var(--acc)}
+.plan ul{list-style:none;margin:26px 0 30px;border-top:1px solid var(--line)}
+.plan li{font-size:14px;padding:11px 0 11px 26px;position:relative;border-bottom:1px solid var(--line);color:#dde1e8}
+.plan li::before{content:"";position:absolute;left:2px;top:18px;width:12px;height:7px;border-left:2.5px solid var(--acc);border-bottom:2.5px solid var(--acc);transform:rotate(-45deg)}
+.plan .btn{margin-top:auto;justify-content:center}
+.plan:not(.pop) .btn{background:transparent;color:var(--txt);border:1px solid rgba(255,255,255,.28);box-shadow:none}
+.plan:not(.pop) .btn:hover{border-color:var(--acc);color:var(--acc)}
+.price-note{text-align:center;margin-top:30px}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr}.plan.pop{order:-1}}
+
+/* ===== Campaign ===== */
+.campaign{background:var(--bg2);padding:0 0 120px}
+.camp-band{
+position:relative;border-radius:26px;overflow:hidden;isolation:isolate;
+padding:74px 58px;border:1px solid rgba(200,245,66,.35);box-shadow:var(--shadow);
+}
+.camp-band .camp-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:64% 40%;z-index:-2}
+.camp-band::before{
+content:"";position:absolute;inset:0;z-index:-1;
+background:linear-gradient(92deg,rgba(8,10,14,.94) 26%,rgba(8,10,14,.78) 58%,rgba(8,10,14,.42) 100%);
+}
+.camp-ghost{
+position:absolute;right:30px;top:50%;transform:translateY(-50%);z-index:-1;pointer-events:none;
+font-size:clamp(96px,13vw,168px);font-weight:900;letter-spacing:.05em;line-height:1;
+color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.15);
+}
+.camp-band h2{font-size:clamp(33px,5vw,56px);line-height:1.32}
+.camp-band h2 .stroke{color:transparent;-webkit-text-stroke:1.5px var(--acc)}
+.camp-band .camp-lead{color:#e2e6ec;font-size:16.5px;line-height:1.95;max-width:540px;margin:20px 0 26px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.camp-meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.camp-meta span{
+font-size:13px;font-weight:700;color:#eef1f5;border:1px solid rgba(255,255,255,.32);
+background:rgba(10,12,16,.4);backdrop-filter:blur(6px);border-radius:999px;padding:7px 16px;
+}
+.camp-meta span b{color:var(--acc)}
+.camp-band .note{color:#b9bfc9;margin-top:20px}
+@media(max-width:640px){
+.campaign{padding-bottom:84px}
+.camp-band{padding:52px 26px}
+.camp-band .camp-bg{object-position:74% 38%}
+.camp-ghost{display:none}
+}
+
+/* ===== Flow ===== */
+.flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;position:relative}
+.step .s-num{
+display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;
+background:var(--acc);color:var(--acc-ink);font-weight:900;margin-bottom:18px;font-size:17px;
+box-shadow:0 0 0 6px rgba(200,245,66,.13);
+}
+.step h3{font-size:16.5px;margin-bottom:8px}
+.step p{color:var(--sub);font-size:13.5px}
+.step::after{
+content:"›";position:absolute;right:-16px;top:50%;transform:translateY(-50%);
+font-size:26px;color:var(--acc);font-weight:900;z-index:1;
+}
+.step:last-child::after{display:none}
+@media(max-width:900px){.flow-grid{grid-template-columns:1fr 1fr}.step::after{display:none}}
+@media(max-width:520px){.flow-grid{grid-template-columns:1fr}}
+
+/* ===== FAQ ===== */
+.faq{background:var(--bg2)}
+.faq-list{max-width:840px;margin:0 auto}
+.qa{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:12px;overflow:hidden}
+.qa button{
+width:100%;background:none;border:none;color:var(--txt);cursor:pointer;text-align:left;
+padding:21px 26px;font-size:16px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:16px;
+font-family:inherit;
+}
+.qa .q-mark{color:var(--acc);font-weight:900;margin-right:10px}
+.qa .icon{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid rgba(200,245,66,.5);position:relative;transition:transform .3s}
+.qa .icon::before,.qa .icon::after{content:"";position:absolute;background:var(--acc);left:50%;top:50%}
+.qa .icon::before{width:12px;height:2px;transform:translate(-50%,-50%)}
+.qa .icon::after{width:2px;height:12px;transform:translate(-50%,-50%)}
+.qa.open .icon{transform:rotate(45deg)}
+.qa .a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.qa .a p{padding:0 26px 24px;color:var(--sub);font-size:14.5px}
+
+/* ===== Access / CTA ===== */
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.route-box{
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+padding:42px 40px;display:flex;align-items:center;
+}
+.route{list-style:none;width:100%}
+.route li{display:flex;gap:22px;align-items:stretch}
+.r-rail{display:flex;flex-direction:column;align-items:center;flex:none}
+.r-num{
+width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(200,245,66,.55);color:var(--acc);
+display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;background:var(--bg2);
+}
+.r-num.goal{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);font-size:20px;box-shadow:0 12px 28px rgba(200,245,66,.3)}
+.r-line{
+flex:1;width:2px;min-height:30px;margin:7px 0;border-radius:2px;
+background:linear-gradient(180deg,rgba(200,245,66,.55),rgba(200,245,66,.12));
+}
+.route li:last-child .r-line{display:none}
+.r-body{padding:5px 0 30px}
+.route li:last-child .r-body{padding-bottom:2px}
+.r-body b{display:block;font-size:20px;letter-spacing:.03em;line-height:1.4}
+.r-body b .mins{color:var(--acc)}
+.r-body .sub{display:block;color:var(--sub);font-size:13.5px;margin-top:4px}
+.r-tag{
+margin:9px 0 0 auto;flex:none;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.2em;
+color:var(--acc);border:1px solid rgba(200,245,66,.45);border-radius:999px;padding:6px 14px;
+}
+@media(max-width:640px){.route-box{padding:34px 26px}.r-tag{display:none}}
+.info-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:36px}
+.info-box table{width:100%;border-collapse:collapse;font-size:14.5px}
+.info-box th{text-align:left;color:var(--sub);font-weight:600;padding:12px 0;width:110px;vertical-align:top;border-bottom:1px solid var(--line)}
+.info-box td{padding:12px 0;border-bottom:1px solid var(--line)}
+.info-box tr:last-child th,.info-box tr:last-child td{border-bottom:none}
+.cta-band{
+margin-top:72px;border-radius:26px;padding:64px 32px;text-align:center;position:relative;overflow:hidden;
+border:1px solid rgba(200,245,66,.35);isolation:isolate;
+}
+.cta-band .cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2}
+.cta-band::before{
+content:"";position:absolute;inset:0;z-index:-1;
+background:linear-gradient(180deg,rgba(9,11,15,.82),rgba(9,11,15,.68) 55%,rgba(9,11,15,.85));
+}
+.cta-band h2{margin-bottom:14px}
+.cta-band p{color:#d5d9e1;margin-bottom:32px}
+.cta-band .note{color:#b9bfc9}
+@media(max-width:860px){.access-grid{grid-template-columns:1fr}}
+
+/* ===== Footer ===== */
+footer{border-top:1px solid var(--line);padding:56px 0 42px;background:#08090d}
+.foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:36px}
+.foot-grid nav{display:flex;gap:26px;font-size:14px;flex-wrap:wrap}
+.foot-grid nav a{color:var(--sub)}
+.foot-grid nav a:hover{color:var(--txt)}
+.disclaimer{
+border:1px dashed rgba(255,255,255,.22);border-radius:12px;padding:17px 21px;font-size:12.5px;color:var(--sub);margin-bottom:26px;
+}
+.copy{font-size:12px;color:#6b7180;text-align:center}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.hero-bg{animation:none}}
+@media(max-width:640px){.sec{padding:84px 0}.wrap{padding:0 20px}}
+</style>
+</head>
+<body>
+
+<header id="header">
+<div class="wrap nav">
+<a class="logo" href="#top" aria-label="PULSE トップへ">
+<svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+<rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#c8f542" stroke-width="2.5"/>
+<path d="M6 17h6l2.5-7 4 12 2.5-5H26" stroke="#c8f542" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<span>PULSE<br><small>PERSONAL GYM</small></span>
+</a>
+<nav class="nav-links" id="navLinks">
+<a href="#features">特徴</a>
+<a href="#trainers">トレーナー</a>
+<a href="#price">料金</a>
+<a href="#flow">利用の流れ</a>
+<a href="#faq">よくある質問</a>
+<a href="#access">アクセス</a>
+</nav>
+<a class="nav-cta" href="#access">無料カウンセリング</a>
+<button class="burger" id="burger" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<main id="top">
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+<video class="hero-bg" src="assets/hero.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline></video>
+<!--
+  【動画差し替えポイント】
+  ヒーロー背景は将来的に動画へ差し替え可能。生成済みの動画
+  assets/media-generation-hero-movie-0-04dc717c-4765-4e7b-be2e-b894f9eee672.mp4 を使う場合は、
+  上の img.hero-bg を下記の video 要素に置き換える（poster には静止画の hero.jpg を指定し、
+  読み込み前・再生不可環境では静止画が表示されるようにする）:
+  <video class="hero-bg" src="assets/media-generation-hero-movie-0-04dc717c-4765-4e7b-be2e-b894f9eee672.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline></video>
+  ※現行のデプロイ経路では動画ファイルを配信できないため、現在は静止画で運用中。
+-->
+<div class="hero-shade"></div>
+<div class="wrap hero-inner">
+<div class="hero-copy">
+<span class="hero-badge">名古屋・栄｜完全個室パーソナルジム</span>
+<h1>変わるのは、<br>体だけじゃ<span class="hl">ない。</span></h1>
+<p class="sub">運動が続かなかった人ほど、来てほしい場所です。続かなかったのは、意志が弱いからじゃないと思っています。PULSEは完全個室・マンツーマン指導で、あなたの生活リズムに合う「続けられる形」を一緒に組み立てます。仕事帰りに寄れる、栄駅から徒歩3分。まずは無料カウンセリングから。</p>
+<div class="hero-cta">
+<a class="btn" href="#access">無料カウンセリングを予約する <span class="arr">→</span></a>
+<a class="btn ghost" href="#price">料金プランを見る</a>
+</div>
+<div class="hero-points">
+<div><b>完全個室</b><span>周りの目を気にせず集中</span></div>
+<div><b>手ぶらOK</b><span>ウェア・シューズ無料貸出</span></div>
+<div><b>駅徒歩3分</b><span>栄駅すぐ・仕事帰りに</span></div>
+</div>
+</div>
+</div>
+<div class="hero-stats">
+<div class="wrap">
+<div><b>92%</b><span>6か月継続率 ※サンプル数値</span></div>
+<div><b>-6.4kg</b><span>3か月の平均変化 ※サンプル数値</span></div>
+<div><b>1対1</b><span>専属トレーナー制</span></div>
+<div><b>50分</b><span>1セッション・週1〜2回</span></div>
+</div>
+</div>
+</section>
+
+<!-- ===== Pain ===== -->
+<section class="sec pain">
+<div class="wrap">
+<div class="sec-head rv">
+<span class="eyebrow">Your Concerns</span>
+<h2>こんなお悩み、<br>ありませんか？</h2>
+</div>
+<div class="pain-grid">
+<div class="pain-item rv">
+<div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 19V9m5.5 10V5M15 19v-8m5 8V7" stroke="#c8f542" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+<div>
+<h3>ジムに入会しても続かない</h3>
+<p>一人だと、つい後回し。「今日は疲れたから、明日にしよう」——その“明日”が、何週間も続いてしまう。PULSEは予約制で、待っているトレーナーがいます。約束がある日は、不思議と足が向くものです。</p>
+</div>
+</div>
+<div class="pain-item rv">
+<div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#c8f542" stroke-width="2.2"/><path d="M12 7v5l3.5 2" stroke="#c8f542" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+<div>
+<h3>忙しくて時間が取れない</h3>
+<p>1回50分、週1回から。ウェアもシューズもタオルも貸し出すので、仕事帰りにバッグひとつで寄れます。残業で遅くなっても、夜23時まで開いています。</p>
+</div>
+</div>
+<div class="pain-item rv">
+<div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 4h14M5 4v16m14-16v16M5 20h14" stroke="#c8f542" stroke-width="2.2" stroke-linecap="round"/><path d="M9 9.5c1.5-1.6 4.5-1.6 6 0M9.5 15c1.2 1.2 3.8 1.2 5 0" stroke="#c8f542" stroke-width="2" stroke-linecap="round"/></svg></div>
+<div>
+<h3>食事制限がつらくて挫折した</h3>
+<p>「明日から糖質オフ」——三日と続かなかった経験、ありませんか。ここで極端な制限はしません。コンビニで何を選ぶか、飲み会の日はどう乗り切るか。現実の食卓に合う組み立て方を、一緒に探します。</p>
+</div>
+</div>
+<div class="pain-item rv">
+<div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12s3.2-6 9-6 9 6 9 6-3.2 6-9 6-9-6-9-6Z" stroke="#c8f542" stroke-width="2.2"/><circle cx="12" cy="12" r="3" stroke="#c8f542" stroke-width="2.2"/></svg></div>
+<div>
+<h3>人目が気になって集中できない</h3>
+<p>フォームが合っているか分からないまま、周りの視線が気になって集中できない。PULSEは完全個室で、ほかの会員と顔を合わせることはありません。見ているのは、専属トレーナーだけです。</p>
+</div>
+</div>
+</div>
+<p class="pain-answer rv">その悩み、<span class="hl">「環境」と「仕組み」</span>で解決できます。</p>
+</div>
+</section>
+
+<!-- ===== Features ===== -->
+<section class="sec" id="features">
+<div class="wrap">
+<div class="feat-layout">
+<figure class="feat-photo rv">
+<div class="ph"><img src="assets/session.jpg" alt="マンツーマンでフォーム指導を受けるセッションの様子" loading="lazy"></div>
+<figcaption>※掲載写真はイメージです。</figcaption>
+<div class="chip">セッションは<b>完全個室</b>・1回50分</div>
+</figure>
+<div>
+<div class="sec-head rv" style="margin-bottom:8px">
+<span class="eyebrow">Features</span>
+<h2>「続かない」を終わらせる、<br><span class="hl">3つの仕組み</span></h2>
+<p class="lead">続くかどうかは、やる気の問題じゃない。先に「続けられる形」を作ってしまうこと——それがPULSEの考え方です。</p>
+</div>
+<div class="feat-list">
+<article class="feat rv">
+<div class="num">01</div>
+<h3>貸し切りの部屋で、いつものトレーナーと</h3>
+<p>前回のトレーニングで右膝に違和感があったこと。昨夜、あまり眠れていないこと。専属トレーナーは、そういう小さな変化も覚えています。その日の体調に合わせてメニューを組み替え、フォームは隣で細かくチェック。「これで合っているのかな」と不安なまま動く時間は、ここにはありません。</p>
+<ul>
+<li>完全個室・完全予約制</li>
+<li>毎回同じ専属トレーナーが担当</li>
+<li>体の悩みに合わせた個別メニュー</li>
+</ul>
+</article>
+<article class="feat rv">
+<div class="num">02</div>
+<h3>食事は、我慢比べにしない</h3>
+<p>今日の食事を写真で送れば、翌日までにトレーナーから返信が届きます。「昨日の飲み会、つい〆のラーメンまで……」そんな報告でも大丈夫。責めるのではなく、次にどう選ぶかを一緒に考える。指導の中心は「食べるな」ではなく、「どう食べるか」です。</p>
+<ul>
+<li>チャットで毎日の食事を報告・相談</li>
+<li>外食・飲み会の日も調整方法を提案</li>
+<li>極端な糖質制限は行いません</li>
+</ul>
+</article>
+<article class="feat rv">
+<div class="num">03</div>
+<h3>仕事帰りに、そのまま寄れる距離</h3>
+<p>続くかどうかは、意外なほど通いやすさで決まります。栄駅から徒歩3分、ウェア一式は無料貸出。思い立った日に、そのまま通えます。出勤前の朝7時から、残業帰りの夜23時まで。</p>
+<ul>
+<li>栄駅から徒歩3分</li>
+<li>ウェア・シューズ・タオル無料貸出</li>
+<li>朝7時〜夜23時まで営業</li>
+</ul>
+</article>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== Trainers ===== -->
+<section class="sec trainers" id="trainers">
+<div class="wrap">
+<div class="sec-head rv">
+<span class="eyebrow">Trainers</span>
+<h2>専属で担当する、<br>2人のトレーナー</h2>
+<p class="lead">※トレーナーの氏名・経歴はサンプル表記です。</p>
+</div>
+<div class="tr-grid">
+<article class="tr-card rv">
+<div class="tr-photo m"><img src="assets/trainer-m.jpg" alt="代表トレーナー 佐藤健太のポートレート" loading="lazy"></div>
+<div class="tr-body">
+<h3>佐藤 健太</h3>
+<p class="role">代表トレーナー</p>
+<p>大手フィットネスクラブで8年、延べ1,200名以上の指導に携わってきました。信条は「きついだけの指導はしない」こと。フォームの小さな癖を見抜く目には定評があり、運動初心者が無理なく続けるための伴走を得意としています。</p>
+<div class="tr-tags"><span>指導歴10年</span><span>初心者サポート</span><span>姿勢改善</span></div>
+</div>
+</article>
+<article class="tr-card rv">
+<div class="tr-photo f"><img src="assets/trainer-f.jpg" alt="トレーナー 鈴木美咲が食事プランをタブレットで示すポートレート" loading="lazy"></div>
+<div class="tr-body">
+<h3>鈴木 美咲</h3>
+<p class="role">トレーナー／食事サポート担当</p>
+<p>管理栄養士として、トレーニングと食事の両面を担当します。モットーは「我慢しない食事改善」。産後ダイエットや生活習慣の見直しなど、食卓からの伴走実績も豊富です。タブレット片手に、今日の献立から一緒に考えます。</p>
+<div class="tr-tags"><span>管理栄養士</span><span>食事改善</span><span>女性のボディメイク</span></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ===== Voices ===== -->
+<section class="sec">
+<div class="wrap">
+<div class="sec-head rv">
+<span class="eyebrow">Voices</span>
+<h2>会員の声</h2>
+<p class="lead">※口コミはサンプル表記です。</p>
+</div>
+<div class="voice-grid">
+<div class="voice rv">
+<div class="stars">★★★★★</div>
+<p>自己流で2年続けて何も変わらなかったのに、通い始めて3か月でズボンのサイズが2つ下がりました。週末に子どもと公園で走り回っても、翌日に疲れが残らなくなったのには自分でも驚きました。毎回「今日はここまでできた」と言ってもらえるのが励みです。</p>
+<p class="who"><b>30代・会社員</b>（通って4か月）</p>
+</div>
+<div class="voice rv">
+<div class="stars">★★★★★</div>
+<p>完全個室なので、人目を気にせず質問できます。食事も「ダメ出し」ではなく代わりの選び方を教えてくれるのが助かります。この前の飲み会も、最初の一杯と〆の選び方だけ決めておいたら、あとは普通に楽しめました。罪悪感なく続けられています。</p>
+<p class="who"><b>40代・会社員</b>（通って7か月）</p>
+</div>
+<div class="voice rv">
+<div class="stars">★★★★★</div>
+<p>仕事帰りに手ぶらで寄れるのが決め手でした。初回の測定で「巻き肩ですね」と言われてから、デスクワーク中の姿勢まで意識するように。週1回・50分だけなのに、階段で息が切れなくなり、姿勢まで褒められるようになりました。</p>
+<p class="who"><b>20代・会社員</b>（通って3か月）</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== Price ===== -->
+<section class="sec price" id="price">
+<div class="wrap">
+<div class="sec-head center rv">
+<span class="eyebrow">Price</span>
+<h2>料金プラン</h2>
+<p class="lead">入会金・月会費はかかりません。回数制だから、払った分だけ通えます。<br>※料金はサンプル表記です。</p>
+</div>
+<div class="price-grid">
+<div class="plan rv">
+<h3>月4回プラン</h3>
+<p class="desc">週1回ペースで無理なく始めたい方に</p>
+<p class="amount">月額 <b>32,800</b> 円（税込）</p>
+<ul>
+<li>パーソナルトレーニング 月4回</li>
+<li>1回50分・完全個室</li>
+<li>食事チャットサポート</li>
+<li>ウェア・シューズ無料貸出</li>
+</ul>
+<a class="btn" href="#access">このプランで相談する</a>
+</div>
+<div class="plan pop rv">
+<span class="tag">一番人気</span>
+<h3>月8回プラン</h3>
+<p class="desc">週2回ペースでしっかり結果を出したい方に</p>
+<p class="amount">月額 <b class="pop-num">59,800</b> 円（税込）</p>
+<ul>
+<li>パーソナルトレーニング 月8回</li>
+<li>1回50分・完全個室</li>
+<li>食事チャットサポート（毎日対応）</li>
+<li>月1回の体組成測定・面談</li>
+<li>ウェア・シューズ無料貸出</li>
+</ul>
+<a class="btn" href="#access">このプランで相談する</a>
+</div>
+<div class="plan rv">
+<h3>短期集中プラン</h3>
+<p class="desc">2か月・全16回で一気に変えたい方に</p>
+<p class="amount">総額 <b>149,800</b> 円（税込）</p>
+<ul>
+<li>パーソナルトレーニング 全16回</li>
+<li>食事管理フルサポート</li>
+<li>週1回の進捗レポート</li>
+<li>終了後の維持プラン優待</li>
+</ul>
+<a class="btn" href="#access">このプランで相談する</a>
+</div>
+</div>
+<p class="note price-note rv">すべてのプランで分割払いに対応しています。無料カウンセリングでは無理な勧誘は行いません。</p>
+</div>
+</section>
+
+<!-- ===== Campaign ===== -->
+<section class="campaign">
+<div class="wrap">
+<div class="camp-band rv">
+<img class="camp-bg" src="assets/session.jpg" alt="" loading="lazy">
+<span class="camp-ghost" aria-hidden="true">TRIAL</span>
+<span class="eyebrow">Trial Campaign</span>
+<h2>いきなり入会、<br>じゃなくて<span class="stroke">いい。</span></h2>
+<p class="camp-lead">まずは無料カウンセリングで、体の状態と目標を整理するところから。希望される方には、体験トレーニングもご案内します。「続けられそうか」は、頭で考えるより、1回動いてみるほうが早いはずです。</p>
+<div class="camp-meta">
+<span>カウンセリング <b>無料・約60分</b></span>
+<span>体験トレーニング <b>ご案内あり</b></span>
+<span>持ち物 <b>不要・手ぶらOK</b></span>
+</div>
+<a class="btn" href="#access">無料カウンセリングを予約する <span class="arr">→</span></a>
+<p class="note">※キャンペーンの内容はサンプル表記です。体験トレーニングは無料カウンセリング時にご案内します。</p>
+</div>
+</div>
+</section>
+
+<!-- ===== Flow ===== -->
+<section class="sec" id="flow">
+<div class="wrap">
+<div class="sec-head rv">
+<span class="eyebrow">Flow</span>
+<h2>ご利用の流れ</h2>
+<p class="lead">お申し込みから初回トレーニングまで、最短3日でスタートできます。</p>
+</div>
+<div class="flow-grid">
+<div class="step rv">
+<span class="s-num">1</span>
+<h3>無料カウンセリング予約</h3>
+<p>Webフォームかお電話で、希望の日時をお知らせください。カウンセリング当日の持ち物は、特にありません。</p>
+</div>
+<div class="step rv">
+<span class="s-num">2</span>
+<h3>カウンセリング・体験</h3>
+<p>目標や生活リズムをヒアリングし、体組成を測定。希望者はそのまま体験トレーニングも受けられます。</p>
+</div>
+<div class="step rv">
+<span class="s-num">3</span>
+<h3>プランのご提案・ご入会</h3>
+<p>測定結果をもとに最適なプランをご提案。内容に納得いただけた場合のみ、ご入会手続きに進みます。</p>
+</div>
+<div class="step rv">
+<span class="s-num">4</span>
+<h3>トレーニング開始</h3>
+<p>専属トレーナーと二人三脚でスタート。食事サポートも初日から利用できます。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec faq" id="faq">
+<div class="wrap">
+<div class="sec-head center rv">
+<span class="eyebrow">FAQ</span>
+<h2>よくある質問</h2>
+</div>
+<div class="faq-list">
+<div class="qa rv">
+<button type="button" aria-expanded="false"><span><span class="q-mark">Q.</span>運動経験がまったくなくても大丈夫ですか？</span><span class="icon"></span></button>
+<div class="a"><p>はい。会員の約7割が、運動初心者からのスタートです。マシンの使い方もフォームも、毎回トレーナーが隣で指導します。負荷はその日の体力に合わせて調整するので、「ついていけない」という心配はありません。</p></div>
+</div>
+<div class="qa rv">
+<button type="button" aria-expanded="false"><span><span class="q-mark">Q.</span>週1回でも効果はありますか？</span><span class="icon"></span></button>
+<div class="a"><p>はい、週1回でも食事サポートと組み合わせれば、十分に変化を実感いただけます。頻度より大切なのは、続けること。希望があれば、自宅でできる簡単なメニューもお渡しします。</p></div>
+</div>
+<div class="qa rv">
+<button type="button" aria-expanded="false"><span><span class="q-mark">Q.</span>食事制限は厳しいですか？</span><span class="icon"></span></button>
+<div class="a"><p>しません。極端な制限は、続かないからです。まずは今の食生活のまま、「置き換えられるもの」から少しずつ。外食や飲み会が多い方でも続けられる組み立てを、一緒に考えます。</p></div>
+</div>
+<div class="qa rv">
+<button type="button" aria-expanded="false"><span><span class="q-mark">Q.</span>予約の変更やキャンセルはできますか？</span><span class="icon"></span></button>
+<div class="a"><p>できます。前日21時までにご連絡いただければ、変更・振替は無料です。当日の体調不良も、まずはご相談ください。無理に通っていただくことはありません。</p></div>
+</div>
+<div class="qa rv">
+<button type="button" aria-expanded="false"><span><span class="q-mark">Q.</span>無料カウンセリングで勧誘されませんか？</span><span class="icon"></span></button>
+<div class="a"><p>しません。カウンセリングの中心は、体の測定と目標の整理です。プランのご提案はしますが、その場で決める必要はありません。持ち帰って、ゆっくり検討してください。</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== Access ===== -->
+<section class="sec" id="access">
+<div class="wrap">
+<div class="sec-head rv">
+<span class="eyebrow">Access</span>
+<h2>アクセス</h2>
+<p class="lead">※店舗情報はサンプル表記です。</p>
+</div>
+<div class="access-grid">
+<div class="route-box rv">
+<ol class="route">
+<li>
+<div class="r-rail"><span class="r-num">1</span><span class="r-line"></span></div>
+<div class="r-body"><b>地下鉄「栄」駅</b><span class="sub">東山線・名城線</span></div>
+</li>
+<li>
+<div class="r-rail"><span class="r-num">2</span><span class="r-line"></span></div>
+<div class="r-body"><b>徒歩<span class="mins">3分</span></b><span class="sub">駅から店舗まで</span></div>
+</li>
+<li>
+<div class="r-rail"><span class="r-num goal">P</span></div>
+<div class="r-body"><b>サンプルビル 4F</b><span class="sub">パーソナルジム PULSE 栄店</span></div>
+<span class="r-tag">GOAL</span>
+</li>
+</ol>
+</div>
+<div class="info-box rv">
+<table>
+<tr><th>店舗名</th><td>パーソナルジム PULSE 栄店</td></tr>
+<tr><th>住所</th><td>〒460-0008 愛知県名古屋市中区栄3-0-0 サンプルビル4F</td></tr>
+<tr><th>アクセス</th><td>地下鉄東山線・名城線「栄」駅 徒歩3分</td></tr>
+<tr><th>営業時間</th><td>7:00〜23:00（年中無休）</td></tr>
+<tr><th>電話</th><td>052-000-0000</td></tr>
+</table>
+</div>
+</div>
+
+<div class="cta-band rv">
+<img class="cta-bg" src="assets/hero.jpg" alt="" loading="lazy">
+<h2>まずは<span class="hl">無料カウンセリング</span>から</h2>
+<p>体の測定と目標の整理だけでも大丈夫です。所要時間は約60分、持ち物は不要です。</p>
+<a class="btn" href="#top" onclick="return false;">無料カウンセリングを予約する <span class="arr">→</span></a>
+<p class="note" style="margin-top:18px">※本ページはポートフォリオ用のサンプルのため、予約フォームは動作しません。</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="foot-grid">
+<a class="logo" href="#top">
+<svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+<rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="#c8f542" stroke-width="2.5"/>
+<path d="M6 17h6l2.5-7 4 12 2.5-5H26" stroke="#c8f542" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<span>PULSE<br><small>PERSONAL GYM</small></span>
+</a>
+<nav>
+<a href="#features">特徴</a>
+<a href="#trainers">トレーナー</a>
+<a href="#price">料金</a>
+<a href="#flow">利用の流れ</a>
+<a href="#faq">よくある質問</a>
+<a href="#access">アクセス</a>
+</nav>
+</div>
+<div class="disclaimer">
+本ページは制作ポートフォリオ用のサンプルLPです。ブランド名・店舗情報・料金・トレーナー経歴・会員の声・各種数値はすべて架空のサンプルであり、実在の店舗・人物とは関係ありません。
+</div>
+<p class="copy">© 2026 PULSE PERSONAL GYM（サンプル）</p>
+</div>
+</footer>
+
+<script>
+// ヘッダーのスクロール状態
+var header = document.getElementById('header');
+window.addEventListener('scroll', function(){
+header.classList.toggle('scrolled', window.scrollY > 24);
+}, {passive:true});
+
+// モバイルメニュー
+var burger = document.getElementById('burger');
+var navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', function(){ navLinks.classList.toggle('open');});
+navLinks.querySelectorAll('a').forEach(function(a){
+a.addEventListener('click', function(){ navLinks.classList.remove('open');});
+});
+
+// FAQアコーディオン
+document.querySelectorAll('.qa').forEach(function(qa){
+var btn = qa.querySelector('button');
+var body = qa.querySelector('.a');
+btn.addEventListener('click', function(){
+var isOpen = qa.classList.contains('open');
+document.querySelectorAll('.qa.open').forEach(function(o){
+o.classList.remove('open');
+o.querySelector('.a').style.maxHeight = null;
+o.querySelector('button').setAttribute('aria-expanded','false');
+});
+if(!isOpen){
+qa.classList.add('open');
+body.style.maxHeight = body.scrollHeight + 'px';
+btn.setAttribute('aria-expanded','true');
+}
+});
+});
+
+// スクロールでふわりと表示
+var io = new IntersectionObserver(function(entries){
+entries.forEach(function(e){
+if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);}
+});
+}, {threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){ io.observe(el);});
+</script>
+</body>
+</html>
