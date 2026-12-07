@@ -32,7 +32,7 @@
 --shadow:0 30px 60px rgba(0,0,0,.45);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{
 font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
 background:var(--bg);color:var(--txt);line-height:1.8;letter-spacing:.02em;
@@ -100,7 +100,7 @@ background:rgba(11,13,17,.97);border-bottom:1px solid var(--line);padding:8px 28
 linear-gradient(90deg,rgba(8,10,14,.9) 0%,rgba(8,10,14,.78) 44%,rgba(8,10,14,.42) 74%,rgba(8,10,14,.5) 100%),
 linear-gradient(180deg,rgba(8,10,14,.42) 0%,rgba(8,10,14,0) 26%,rgba(8,10,14,0) 55%,rgba(11,13,17,.92) 96%)
 }
-.hero-inner{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;padding:158px 0 56px;width:100%}
+.hero-inner{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;padding:116px 0 28px;width:100%}
 .hero-copy{max-width:780px}
 .hero-place{
 display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.3);color:#eef1f5;
@@ -447,6 +447,36 @@ footer{padding-bottom:26px}
 .fixed-bar a{font-size:12.5px}
 }
 
+/* ===== ECG pulse motif（PULSEの視覚的署名） ===== */
+.hero-ecg{position:relative;z-index:1;display:flex;align-items:center;padding:6px clamp(20px,6vw,72px) 12px;clip-path:inset(0 100% 0 0);animation:ecgReveal 2.6s ease .35s forwards}
+@keyframes ecgReveal{to{clip-path:inset(0 0% 0 0)}}
+.hero-ecg .ecg-line{flex:1;height:2px;background:rgba(200,245,66,.55)}
+.hero-ecg svg{display:block;flex:none;width:min(420px,58%);aspect-ratio:10/1;height:auto;overflow:visible}
+.hero-ecg path{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 7px rgba(200,245,66,.5))}
+.zone-tag{
+display:inline-block;font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--acc);
+border:1px solid rgba(200,245,66,.45);border-radius:999px;padding:4px 13px;margin-bottom:12px;
+}
+
+/* ===== Pace design（90日ペース設計：4ゾーンの看板ブロック） ===== */
+.pace-design{margin-bottom:72px}
+.pace-ecg{display:flex;align-items:center;gap:18px;max-width:720px;margin:0 auto 40px}
+.pace-ecg .pace-line{flex:1;height:2px;background:rgba(200,245,66,.5)}
+.pace-ecg svg{flex:none;width:200px;height:20px}
+.pace-ecg path{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pace-zones{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pace-zone{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 22px}
+.pace-zone .z-num{font-size:13px;font-weight:800;letter-spacing:.3em;color:var(--acc)}
+.pace-zone h3{font-size:17px;margin:10px 0 4px}
+.pace-zone .z-gloss{font-size:13px;color:var(--acc);font-weight:700;margin-bottom:10px}
+.pace-zone p{color:var(--sub);font-size:13.5px;line-height:1.75}
+@media(max-width:900px){.pace-zones{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pace-zones{grid-template-columns:1fr}}
+@media(max-width:640px){
+.hero-ecg svg{width:72%}
+}
+@media(prefers-reduced-motion:reduce){.hero-ecg{animation:none;clip-path:none}}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
@@ -488,8 +518,8 @@ footer{padding-bottom:26px}
 <div class="hero-copy">
 <span class="hero-place">名古屋・栄｜完全個室マンツーマン</span>
 <h1>続かない<br class="sp">ダイエットを、<br><span class="hl">終わらせる。</span></h1>
-<p class="sub sub-full">自己流で続かなかった人へ。PULSEは、専属トレーナーがあなたの生活リズムに合う進め方を一緒に作る、栄駅徒歩3分のパーソナルジムです。</p>
-<p class="sub sub-short">栄駅3分。続けられる仕組みから一緒に作る、完全個室のパーソナルジム。</p>
+<p class="sub sub-full">自己流で続かなかった人へ。PULSEは、激しい追い込みで息を切らすのではなく、あなたの生活の「脈＝ペース」が整う設計を専属トレーナーと一緒に作る、栄駅徒歩3分のパーソナルジムです。</p>
+<p class="sub sub-short">栄駅3分。生活の「脈＝ペース」を整える設計から一緒に作る、完全個室のパーソナルジム。</p>
 <div class="hero-badges">
 <span class="alt">無料体験 60分</span>
 <span class="alt">入会金 <b>0円</b></span>
@@ -500,6 +530,11 @@ footer{padding-bottom:26px}
 <p class="cta-note">所要60分・持ち物なし・勧誘なし</p>
 </div>
 </div>
+</div>
+<div class="hero-ecg" aria-hidden="true">
+<span class="ecg-line"></span>
+<svg viewBox="0 0 640 64" focusable="false"><path d="M0 32 H140 c6-9 14-9 20 0 H250 l6 6 10-32 9 38 6-12 H400 c10-13 22-13 32 0 H640"/></svg>
+<span class="ecg-line"></span>
 </div>
 <div class="hero-stats">
 <div class="wrap">
@@ -515,7 +550,7 @@ footer{padding-bottom:26px}
 <section class="sec pain">
 <div class="wrap">
 <div class="sec-head rv">
-<span class="eyebrow">Sound Familiar?</span>
+<span class="eyebrow">Before</span>
 <h2>今までのダイエット、<br>こんな終わり方をしていませんか？</h2>
 </div>
 <ul class="pain-list">
@@ -566,6 +601,44 @@ footer{padding-bottom:26px}
 <!-- ===== Features ===== -->
 <section class="sec" id="features">
 <div class="wrap">
+<div class="pace-design rv">
+<div class="sec-head center" style="margin-bottom:40px">
+<span class="eyebrow">Pace Design</span>
+<h2>90日、脈を整える<span class="hl">ペース設計</span></h2>
+<p class="lead">気合で走り続けるのではなく、生活の脈＝ペースを段階ごとに整えていく。PULSEの進め方は、この4つのゾーンでできています。</p>
+</div>
+<div class="pace-ecg" aria-hidden="true">
+<span class="pace-line"></span>
+<svg viewBox="0 0 640 64" focusable="false"><path d="M0 32 H60 l6 6 10-32 9 38 6-12 H160 c6-9 14-9 20 0 H260 l6 6 10-32 9 38 6-12 H400 c10-13 22-13 32 0 H640"/></svg>
+<span class="pace-line"></span>
+</div>
+<ol class="pace-zones">
+<li class="pace-zone">
+<span class="z-num">ZONE 0</span>
+<h3>安静期</h3>
+<p class="z-gloss">動けずにいた今まで</p>
+<p>入会しても続かない、自己流で変わらない。止まっていた日常が、ここでのスタート地点です。</p>
+</li>
+<li class="pace-zone">
+<span class="z-num">ZONE 1</span>
+<h3>最初の一拍</h3>
+<p class="z-gloss">無料体験60分</p>
+<p>カウンセリング15分・体験30分・プランシート15分。自分に合う進め方を、まず確かめます。</p>
+</li>
+<li class="pace-zone">
+<span class="z-num">ZONE 2</span>
+<h3>軌道に乗る</h3>
+<p class="z-gloss">3ヶ月の変化</p>
+<p>週1〜2回のセッションと食事のペースで、生活の中にトレーニングが組み込まれていきます。</p>
+</li>
+<li class="pace-zone">
+<span class="z-num">ZONE 3</span>
+<h3>安定期</h3>
+<p class="z-gloss">卒業後の維持</p>
+<p>月2回の維持プランで、整えたペースをそのまま保ちます。</p>
+</li>
+</ol>
+</div>
 <div class="feat-layout">
 <figure class="feat-photo rv">
 <div class="ph"><img src="assets/ba-woman20.webp" alt="女性会員がトレーナーの指導でバーベルスクワットをする様子" loading="lazy"></div>
@@ -576,7 +649,7 @@ footer{padding-bottom:26px}
 <div class="sec-head rv" style="margin-bottom:8px">
 <span class="eyebrow">How It Works</span>
 <h2>意志ではなく、<span class="hl">仕組み</span>で続ける</h2>
-<p class="lead">続くかどうかは、やる気の問題じゃない。先に「続けられる形」を作ってしまうこと——それがPULSEの考え方です。</p>
+<p class="lead">続くかどうかは、やる気の問題じゃない。止まっていた日常（安静時）から、体験で脈を上げ、トレーニングでゾーンに入り、卒業後は整えていく——その流れを先に作ってしまうことが、PULSEの考え方です。</p>
 </div>
 <div class="feat-list">
 <article class="feat rv">
@@ -619,7 +692,7 @@ footer{padding-bottom:26px}
 <section class="sec ba" id="results">
 <div class="wrap">
 <div class="sec-head rv">
-<span class="eyebrow">3 Months Later</span>
+<span class="eyebrow">Results</span>
 <h2>3ヶ月後、最初に気づいたのは服でした</h2>
 <p class="lead">※数値・コメントはすべてサンプル表記です。写真はトレーニング風景のイメージで、変身前後の写真ではありません。</p>
 </div>
@@ -665,7 +738,7 @@ footer{padding-bottom:26px}
 <div class="wrap">
 <div class="sec-head rv">
 <span class="eyebrow">Your Coaches</span>
-<h2>専属で担当するのは、<br>5名のトレーナー。</h2>
+<h2>呼吸とフォームの小さな乱れに、<br>最初に気づく人。</h2>
 <p class="lead">※トレーナー5名在籍（サンプル）。朝7時〜夜23時の営業を、5名のトレーナーが交代で担当します。ここでは代表の2名をご紹介します。氏名・経歴・資格はサンプル表記です。</p>
 </div>
 <div class="tr-grid">
@@ -674,7 +747,7 @@ footer{padding-bottom:26px}
 <div class="tr-body">
 <h3>佐藤 健太</h3>
 <p class="role">代表トレーナー｜初心者のフォーム指導・姿勢改善</p>
-<p>指導歴10年（うち大手フィットネスクラブ8年）。延べ1,200名以上の指導に携わってきました。信条は「きついだけの指導はしない」こと。フォームの小さな癖を見抜く目には定評があり、運動初心者が無理なく続けるための伴走を得意としています。</p>
+<p>指導歴10年（うち大手フィットネスクラブ8年）。延べ1,200名以上の指導に携わってきました。信条は「きついだけの指導はしない」こと。フォームの小さな癖を見抜く目には定評があり、いつもより息が上がるのが早い日は、睡眠や疲れを聞いてその場で負荷を組み替えます。運動初心者が無理なく続けるための伴走を得意としています。</p>
 <ul class="tr-points">
 <li>指導歴10年・延べ1,200名以上の指導実績（サンプル）</li>
 <li>NSCA認定パーソナルトレーナー（サンプル）</li>
@@ -755,6 +828,7 @@ footer{padding-bottom:26px}
 <p class="split-note rv">※分割払いに対応しています：月々¥4,900〜（例：プレミアム総額¥316,800を72回払いにした場合／支払総額¥352,800・分割手数料¥36,000を含みます）。<br>※料金・分割条件はすべてサンプル表記です。</p>
 <div class="maint rv">
 <div class="m-txt">
+<span class="zone-tag">卒業後の維持</span>
 <h3>卒業後の<span class="hl">維持プラン</span></h3>
 <p>プレミアム修了後、または月額プランからの切り替えで、リバウンドが不安な時期を月2回で見守ります。</p>
 </div>
@@ -772,8 +846,8 @@ footer{padding-bottom:26px}
 <div class="wrap">
 <div class="sec-head rv">
 <span class="eyebrow">Compare</span>
-<h2>ほかの選択肢と、<span class="hl">比べて</span>ください</h2>
-<p class="lead">迷ったら、条件で比べるのが一番確実です。</p>
+<h2>比べるのは、追い込みの激しさではなく<span class="hl">「続く条件」</span>です</h2>
+<p class="lead">派手な減量数字より、3ヶ月無理なく通い続けられる約束があるかで比べてください。</p>
 </div>
 <div class="cmp-wrap rv">
 <table class="cmp">
@@ -945,7 +1019,7 @@ footer{padding-bottom:26px}
 <!-- ===== Reserve ===== -->
 <div class="reserve" id="reserve">
 <div class="reserve-box rv">
-<span class="eyebrow" style="display:flex;justify-content:center">Free Trial</span>
+<span class="eyebrow" style="display:flex;justify-content:center">Reservation</span>
 <h2>無料体験のご予約</h2>
 <p class="r-lead">栄駅徒歩3分・完全個室。所要60分、持ち物は不要です。</p>
 <p class="r-assure">体験したその日に、<span class="hl">決めなくて大丈夫です。</span></p>
